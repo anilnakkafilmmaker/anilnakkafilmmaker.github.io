@@ -66,6 +66,14 @@ figcaption{color:var(--muted);font-size:.9rem;padding-top:8px}
 #contact h2::after{display:none}#contact h2{justify-content:center}
 @media (max-width:760px){header,.feature,.stage{grid-template-columns:minmax(0,1fr);gap:32px}header{padding-top:32px;text-align:center}header .face{order:-1;max-width:260px}header p{margin-inline:auto}.cta{justify-content:center}section{padding-block:48px}.grid{grid-template-columns:minmax(0,1fr)}#photos .grid{columns:2 140px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
+
+header{display:block;max-width:none;width:100%;box-sizing:border-box;text-align:center;padding:56px 16px 0;min-height:calc(500px + 30vw);background:linear-gradient(to bottom,var(--bg) 0,rgba(12,14,20,.35) 45%,transparent 80%,var(--bg) 100%),url(img/hero-stage.jpg) center bottom/100% auto no-repeat,#000}
+header p{margin-inline:auto}header .cta{justify-content:center}
+.aboutgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:48px;align-items:start}.aboutgrid .face{width:100%;height:auto}
+.poses{margin-bottom:28px;padding-top:24px;background:radial-gradient(ellipse at 50% 60%,rgba(214,174,98,.28),transparent 68%);border-bottom:1px solid var(--line)}
+.poses img{display:block;margin-inline:auto;width:100%;max-width:760px;height:auto;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
+@media (max-width:760px){header{padding-top:32px;min-height:0;padding-bottom:250px;background-size:100% 100%,auto 340px,auto}.aboutgrid{grid-template-columns:minmax(0,1fr)}.aboutgrid .face{max-width:260px;margin-inline:auto}}
+header p{text-shadow:0 1px 8px #000;color:var(--ink,#f1ede2)}
 </style>
 </head>
 <body>
@@ -77,11 +85,11 @@ figcaption{color:var(--muted);font-size:.9rem;padding-top:8px}
 <div class="te" lang="te">అనిల్ నక్క</div>
 <p>Actor, writer, director and theatre artist in Telugu cinema. Open to film roles, commercials, theatre, direction, writing and collaborations.</p>
 <div class="cta"><a class="btn solid" href="https://www.aha.video/movie/sanjeev">Watch Sanjeev on aha</a><a class="btn" href="https://drive.google.com/file/d/1T-Zubh6DL_JUVc64bMPc-unsNOnZOPZ6/view">Showreel</a></div></div>
-<img class="face" src="img/anil-nakka.jpg" width="900" height="900" alt="Anil Nakka">
 </header>
 
 <section id="about">
 <h2>About</h2>
+<div class="aboutgrid"><div>
 <p>Anil Nakka comes from Cherial in Siddipet district, Telangana, and works out of Hyderabad. He runs VB Cinema, an independent film production company. His debut feature as writer, director and lead actor is Sanjeev.</p>
 <ul>
 <li><b>Works as</b> · Actor, Writer, Director, Producer</li>
@@ -91,6 +99,7 @@ figcaption{color:var(--muted);font-size:.9rem;padding-top:8px}
 <li><b>Height</b> · 5'6" (168 cm)</li>
 <li><b>Location</b> · Hyderabad, available for travel</li>
 </ul>
+</div><img class="face" src="img/anil-nakka.jpg" width="900" height="900" alt="Anil Nakka"></div>
 </section>
 
 <section id="films">
@@ -114,6 +123,7 @@ figcaption{color:var(--muted);font-size:.9rem;padding-top:8px}
 </div>
 <h3>Dhethadi and YouTube work</h3>
 <p>Actor in Dhethadi, a Tamada Media series, and other YouTube videos. <a href="https://youtube.com/playlist?list=PLw2Y7mJouIBS5VbKcAxh3dvetE6W8CC6N">Watch the playlist</a></p>
+<div class="grid"><figure><img src="img/yt-harika.jpg" width="900" height="506" alt="Anil Nakka with Harika in a Dhethadi video" loading="lazy"><figcaption>Dhethadi · with Harika</figcaption></figure><figure><img src="img/yt-dhethadi.jpg" width="900" height="382" alt="Anil Nakka in a Dhethadi video" loading="lazy"><figcaption>Dhethadi</figcaption></figure><figure><img src="img/yt-bondi.jpg" width="900" height="376" alt="Anil Nakka in a Bondi Star video" loading="lazy"><figcaption>Bondi Star</figcaption></figure><figure><img src="img/yt-chillmaama.jpg" width="900" height="506" alt="Anil Nakka in a Chill Maama video" loading="lazy"><figcaption>Chill Maama</figcaption></figure></div>
 </section>
 
 <section id="theatre">
@@ -131,12 +141,12 @@ figcaption{color:var(--muted);font-size:.9rem;padding-top:8px}
 
 <section id="photos">
 <h2>Photos</h2>
+<div class="poses"><img src="img/poses.webp" width="1400" height="951" alt="Anil Nakka, three full-length poses in a blue shirt" loading="lazy"></div>
 <div class="grid">
-<img src="img/look-1.jpg" width="774" height="991" alt="Anil Nakka, look 1" loading="lazy">
-<img src="img/look-2.jpg" width="373" height="527" alt="Anil Nakka, look 2" loading="lazy">
+<img src="img/event.jpg" width="900" height="1136" alt="Anil Nakka at a Sanjeev event" loading="lazy">
 <img src="img/look-4.jpg" width="553" height="991" alt="Anil Nakka, look 4" loading="lazy">
 <img src="img/look-5.jpg" width="634" height="444" alt="Anil Nakka, look 5" loading="lazy">
-<img src="img/look-6.jpg" width="798" height="898" alt="Anil Nakka, look 6" loading="lazy">
+<img src="img/blazer.jpg" width="782" height="449" alt="Anil Nakka in a blazer" loading="lazy">
 </div>
 </section>
 
