@@ -37,11 +37,16 @@ section{padding:40px 0;border-top:1px solid #332a23}
 footer{text-align:center;color:var(--muted);padding:32px 16px;border-top:1px solid #332a23;font-size:.9rem}
 body{overflow-x:hidden}
 @media(max-width:760px){header{display:block;padding:105vw 16px 32px;background-size:auto 105vw;background-position:36% top}}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.badges span{border:1.5px solid var(--text);border-radius:5px;padding:2px 10px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{border:1px solid #332a23;border-radius:20px;padding:3px 12px;font-size:.85rem;color:var(--muted)}
+h3{font-size:1.1rem;margin:16px 0 4px}
 </style>
 </head>
 <body>
 <nav>
-  <a href="#trailer">Trailer</a><a href="#songs">Songs</a><a href="#story">Story</a><a href="#awards">Awards</a><a href="#press">Press</a><a href="#team">Cast &amp; Crew</a><a href="#contact">Contact</a>
+  <a href="#trailer">Trailer</a><a href="#songs">Songs</a><a href="#story">Story</a><a href="#awards">Awards</a><a href="#team">Cast &amp; Crew</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
 </nav>
 <main class="wrap">
   <header>
@@ -50,7 +55,7 @@ body{overflow-x:hidden}
       <h1><img src="title.png" alt="Sanjeev"></h1>
       <p lang="te" style="font-size:1.8rem">సంజీవ్</p>
       <p class="meta">Telugu · Emotional Drama · 70 min · Written and directed by Anil Nakka</p>
-      <p class="meta">Dolby 5.1 · English subtitles</p>
+      <p class="badges"><span><b>DOLBY</b> 5.1</span><span><b>CC</b> English Subtitles</span></p>
       <p class="meta">Streaming since 21 August 2026</p>
       <p>An aspiring actor from rural Telangana battles financial hardships, self-doubt and life's harsh realities while relentlessly pursuing his dream of making it in the film industry.</p>
       <a class="btn" href="https://www.aha.video/movie/sanjeev" target="_blank" rel="noopener">Watch on aha</a>
@@ -103,31 +108,6 @@ body{overflow-x:hidden}
     </div>
   </section>
 
-  <section id="launches">
-    <h2>Launches</h2>
-    <ul class="grid">
-      <li>Rahul Sipligunj<span>Launched the song "Ayyindhi Ra Zindagi"</span></li>
-      <li>Priyadarshi<span>Launched the teaser</span></li>
-      <li>BVS Ravi<span>Launched the song "Patnam Achina Porgada"</span></li>
-      <li>Madhura Sreedhar and Sanjeev Reddy<span>Revealed the first look</span></li>
-      <li>Sailesh Kolanu<span>Launched the song "Kalalake"</span></li>
-      <li>Mamidi Harikrishna<span>Announced the title</span></li>
-      <li>Alkeya Harika<span>Announced the title</span></li>
-    </ul>
-  </section>
-
-  <section id="press">
-    <h2>Press</h2>
-    <ul class="grid">
-      <li><a href="https://tv9telugu.com/entertainment/ott/sanjeev-movie-review-in-telugu-directed-by-anil-nakka-and-featured-anil-nakka-laya-miryala-streaming-in-aha-ott-1893310.html" target="_blank" rel="noopener">TV9 Telugu review</a></li>
-      <li><a href="https://telugu.oneindia.com/entertainment/sanjeev-filmed-in-just-four-days-depicts-the-emotional-journey-of-young-man-fighting-for-his-dream-503763.html" target="_blank" rel="noopener">Oneindia Telugu review</a></li>
-      <li><a href="https://www.bigtvlive.com/ott/telugu-independent-movie-sanjeev-now-streaming-on-aha.html" target="_blank" rel="noopener">BIG TV review</a></li>
-      <li><a href="https://ntvtelugu.com/movie-news/ott-news/sanjeev-telugu-independent-film-set-for-aha-ott-release-1002518.html" target="_blank" rel="noopener">NTV Telugu</a></li>
-      <li><a href="https://telugu.abplive.com/entertainment/ott-webseries/sanjeev-movie-ott-platform-anil-nakka-laya-miryala-social-drama-where-to-watch-on-aha-255817" target="_blank" rel="noopener">ABP Live</a></li>
-      <li><a href="https://timesofindia.indiatimes.com/videos/entertainment/web-series/telugu/sanjeev-trailer-anil-nakka-laya-mirayala-and-bhupathi-ky-starrer-sanjeev-official-trailer/videoshow/133387361.cms" target="_blank" rel="noopener">The Times of India: trailer</a></li>
-    </ul>
-  </section>
-
   <section id="team">
     <h2>Cast</h2>
     <ul class="grid">
@@ -163,7 +143,53 @@ body{overflow-x:hidden}
       <li>Creative Theatre<span>Casting Support</span></li>
       <li>Vnique Entertainment<span>Dubbing and SFX Studio</span></li>
       <li>V Sound Studios<span>Sound Mixing Studio</span></li>
-      <li>Telangana Culture<span>Supported by</span></li>
+    </ul>
+  </section>
+
+    <section id="support">
+    <h2>Supported by</h2>
+    <ul class="chips">
+      <li>Sekhar Kammula</li>
+      <li>Rahul Ravindran</li>
+      <li>Priyadarshi</li>
+      <li>Rahul Sipligunj</li>
+      <li>BVS Ravi</li>
+      <li>Sailesh Kolanu</li>
+      <li>Madhura Sreedhar</li>
+      <li>Sanjeev Reddy</li>
+      <li>Mamidi Harikrishna</li>
+      <li>Alkeya Harika</li>
+      <li>Telangana Culture</li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <h3>VB Cinema</h3>
+    <p>VB Cinema is an independent film production company based in Hyderabad, run by writer, director and actor Anil Nakka. Sanjeev is produced under its banner.</p>
+    <h3>Team APPAH</h3>
+    <p>Team APPAH is a collective of five friends brought together by a shared passion for cinema. The group grew out of theatre collaborations with the Department of Language and Culture, Government of Telangana. The team executed the production of Sanjeev.</p>
+  </section>
+
+  <section id="reviews">
+    <h2>Reviews &amp; Mentions</h2>
+    <ul class="grid">
+      <li><a href="https://tv9telugu.com/entertainment/ott/sanjeev-movie-review-in-telugu-directed-by-anil-nakka-and-featured-anil-nakka-laya-miryala-streaming-in-aha-ott-1893310.html" target="_blank" rel="noopener">TV9 Telugu: review</a></li>
+      <li><a href="https://telugu.oneindia.com/entertainment/sanjeev-filmed-in-just-four-days-depicts-the-emotional-journey-of-young-man-fighting-for-his-dream-503763.html" target="_blank" rel="noopener">Oneindia Telugu: review</a></li>
+      <li><a href="https://www.bigtvlive.com/ott/telugu-independent-movie-sanjeev-now-streaming-on-aha.html" target="_blank" rel="noopener">BIG TV: review</a></li>
+      <li><a href="https://letterboxd.com/film/sanjeev/" target="_blank" rel="noopener">Letterboxd: audience reviews</a></li>
+      <li><a href="https://www.imdb.com/title/tt36653351/" target="_blank" rel="noopener">IMDb</a></li>
+      <li><a href="https://www.themoviedb.org/movie/1473091-sanjeev" target="_blank" rel="noopener">TMDB</a></li>
+      <li><a href="https://tv9telugu.com/videos/short-videos/anil-nakkas-sanjeev-the-4-day-filmmaking-marvel-by-a-young-director-video" target="_blank" rel="noopener">TV9 Telugu: video story</a></li>
+      <li><a href="https://tv9telugu.com/entertainment/tollywood/sanjeev-movie-trailer-released-directed-by-anil-nakka-and-premieres-on-21st-august-on-aha-ott-1892675.html" target="_blank" rel="noopener">TV9 Telugu: trailer story</a></li>
+      <li><a href="https://tv9telugu.com/entertainment/ott/telugu-independent-film-sanjeev-set-for-ott-release-on-aha-1883145.html" target="_blank" rel="noopener">TV9 Telugu: OTT release</a></li>
+      <li><a href="https://ntvtelugu.com/movie-news/ott-news/sanjeev-telugu-independent-film-set-for-aha-ott-release-1002518.html" target="_blank" rel="noopener">NTV Telugu</a></li>
+      <li><a href="https://telugu.abplive.com/entertainment/ott-webseries/sanjeev-movie-ott-platform-anil-nakka-laya-miryala-social-drama-where-to-watch-on-aha-255817" target="_blank" rel="noopener">ABP Live</a></li>
+      <li><a href="https://timesofindia.indiatimes.com/videos/entertainment/web-series/telugu/sanjeev-trailer-anil-nakka-laya-mirayala-and-bhupathi-ky-starrer-sanjeev-official-trailer/videoshow/133387361.cms" target="_blank" rel="noopener">The Times of India: trailer</a></li>
+      <li><a href="https://prajajyothinews.com/28320/" target="_blank" rel="noopener">Praja Jyothi</a></li>
+      <li><a href="https://www.bigtvlive.com/movies/sanjeev-movie-poster-released-know-speciality-of-film.html" target="_blank" rel="noopener">BIG TV: first-look poster</a></li>
+      <li><a href="https://miniboxoffice.com/indian-world-film-festival/news-and-blogs-detail.php?id=MjA1" target="_blank" rel="noopener">Indian World Film Festival: feature</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sanjeev_(film)" target="_blank" rel="noopener">Wikipedia</a></li>
     </ul>
   </section>
 
