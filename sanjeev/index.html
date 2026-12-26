@@ -18,9 +18,9 @@ a{color:var(--accent)}
 nav{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;padding:14px 16px;border-bottom:1px solid #332a23}
 nav a{color:var(--muted);text-decoration:none}
 .wrap{max-width:880px;margin:0 auto;padding:0 16px}
-header{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center;padding:48px 0}
-header img{width:100%;max-width:300px;border-radius:8px}
-.intro{flex:1 1 300px}
+header{display:flex;align-items:center;width:100vw;margin-left:calc(50% - 50vw);min-height:56.25vw;padding:40px 5vw;background:#000 url(hero.jpg) no-repeat;background-size:100vw auto;background-position:left 34vw center}
+h1 img{display:block;width:100%;max-width:440px}
+.intro{width:100%;max-width:440px}
 h1{font:700 clamp(3rem,12vw,5.5rem)/1 Georgia,serif;letter-spacing:.04em}
 h2{font:700 1.6rem Georgia,serif;color:var(--accent);margin-bottom:16px}
 .meta{color:var(--muted);margin:8px 0 16px}
@@ -35,6 +35,8 @@ section{padding:40px 0;border-top:1px solid #332a23}
 .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
 .photos img{width:100%;height:260px;object-fit:cover;object-position:top;border-radius:8px}
 footer{text-align:center;color:var(--muted);padding:32px 16px;border-top:1px solid #332a23;font-size:.9rem}
+body{overflow-x:hidden}
+@media(max-width:760px){header{display:block;padding:105vw 16px 32px;background-size:auto 105vw;background-position:36% top}}
 </style>
 </head>
 <body>
@@ -43,9 +45,9 @@ footer{text-align:center;color:var(--muted);padding:32px 16px;border-top:1px sol
 </nav>
 <main class="wrap">
   <header>
-    <img src="https://anilnakkafilmmaker.github.io/img/sanjeev-poster.jpg" alt="Sanjeev poster" onerror="this.remove()">
+    
     <div class="intro">
-      <h1>SANJEEV</h1>
+      <h1><img src="title.png" alt="Sanjeev"></h1>
       <p lang="te" style="font-size:1.8rem">సంజీవ్</p>
       <p class="meta">Telugu · Emotional Drama · 70 min · Written and directed by Anil Nakka</p>
       <p class="meta">Dolby 5.1 · English subtitles</p>
@@ -86,7 +88,7 @@ footer{text-align:center;color:var(--muted);padding:32px 16px;border-top:1px sol
     <h2>Recognition</h2>
     <ul class="grid">
       <li>Special Jury Mention<span>16th Dadasaheb Phalke International Film Festival</span></li>
-      <li>Best Debut Director<span>12th Indian World Film Festival</span></li>
+      <li>Best Debut Director<span>10th Indian World Film Festival</span></li>
       <li>Best First-Time Filmmaker<span>MEI International Film Festival</span></li>
       <li>Best Debut Feature Film<span>Rameshwaram International Film Festival</span></li>
       <li>Best Debut Feature Film<span>Kodaikanal International Film Festival</span></li>
